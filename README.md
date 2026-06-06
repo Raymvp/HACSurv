@@ -80,7 +80,7 @@ Some practitioners may wish to specify a known copula for survival analysis. Usi
 First, you can use the copula toolbox to sample from your specified copula. Then, use MLE to learn the copula network from these samples. Finally, freeze the HAC network to perform survival analysis.
 
 If you have any questions or are interested in collaboration, feel free to contact:  
-xliu@seu.edu.cn
+xin.liu@adelaide.edu.au
 
 ---
 
@@ -89,13 +89,18 @@ xliu@seu.edu.cn
 
 If you find this work useful, please consider citing our paper:
 ```bibtex
-@inproceedings{
-liu2025hacsurv,
-title={{HACS}urv: A Hierarchical Copula-based Approach for Survival Analysis with Dependent Competing Risks},
-author={Xin Liu and Weijia Zhang and Min-Ling Zhang},
-booktitle={The 28th International Conference on Artificial Intelligence and Statistics},
-year={2025},
-url={https://openreview.net/forum?id=R2Xaxv4ADz}
+@InProceedings{pmlr-v258-liu25h,
+  title = 	 {HACSurv: A Hierarchical Copula-Based Approach for Survival Analysis with Dependent Competing Risks},
+  author =       {Liu, Xin and Zhang, Weijia and Zhang, Min-Ling},
+  booktitle = 	 {Proceedings of The 28th International Conference on Artificial Intelligence and Statistics},
+  pages = 	 {3079--3087},
+  year = 	 {2025},
+  editor = 	 {Li, Yingzhen and Mandt, Stephan and Agrawal, Shipra and Khan, Emtiyaz},
+  volume = 	 {258},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {03--05 May},
+  publisher =    {PMLR},
 }
+
 ```
 
